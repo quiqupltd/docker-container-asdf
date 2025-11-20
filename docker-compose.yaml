@@ -11,7 +11,7 @@ services:
         alpine_image: 'alpine:${ALPINE_VERSION}'
       platforms:
         - 'linux/amd64'
-        - 'linux/arm64'
+        # - 'linux/arm64'
       tags:
         - '${ASDF_REGISTRY_BASE}:latest' # set alpine as default latest images
         - '${ALPINE_IMAGE_REPO_PATH}-${ASDF_VERSION}' # set as default asdf images
@@ -45,7 +45,7 @@ services:
         debian_image: debian:${DEBIAN_VERSION}
       platforms:
         - 'linux/amd64'
-        - 'linux/arm64'
+        # - 'linux/arm64'
       tags:
         - '${DEBIAN_IMAGE_REPO_PATH}-build${BUILD_NUMBER}'
         - '${DEBIAN_IMAGE_REPO_PATH}-${DEBIAN_VERSION_CODENAME}'
