@@ -44,8 +44,8 @@ services:
         go_build_version: 'golang:${GOLANG_VERSION}-${DEBIAN_VERSION_CODENAME}'
         debian_image: debian:${DEBIAN_VERSION}
       platforms:
-        - 'linux/amd64'
-        # - 'linux/arm64'
+        # - 'linux/amd64'
+        - 'linux/arm64'
       tags:
         - '${DEBIAN_IMAGE_REPO_PATH}-build${BUILD_NUMBER}'
         - '${DEBIAN_IMAGE_REPO_PATH}-${DEBIAN_VERSION_CODENAME}'
