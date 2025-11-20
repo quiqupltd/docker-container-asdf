@@ -4,11 +4,11 @@ on:
     branches:
       - main
     paths-ignore:
-      - '*.md'
-      - 'docs/**'
-      - '.gitignore'
-      - '.github/**'
-      - 'COPYING'
+      - "*.md"
+      - "docs/**"
+      - ".gitignore"
+      - ".github/**"
+      - "COPYING"
 
 jobs:
   tag-semver-release:
@@ -22,12 +22,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.merge_commit_sha }}
-          fetch-depth: '0'
+          fetch-depth: "0"
       - name: Bump version and push tag
         # docs: https://github.com/anothrNick/github-tag-action
         # Any commit message that includes #major, #minor, #patch, or #none will trigger the respective version bump.
         # If no #major, #minor or #patch tag is contained in the merge commit message, it will bump whichever DEFAULT_BUMP
-        # is set to (which is minor by default) 
+        # is set to (which is minor by default)
         uses: anothrNick/github-tag-action@v1
         id: semver # Keep the ID for the step
         env:
